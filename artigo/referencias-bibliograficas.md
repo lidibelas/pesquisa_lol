@@ -97,6 +97,26 @@ RADFORD, Alec et al. Robust Speech Recognition via Large-Scale Weak Supervision.
 
 **Como usar no meu trabalho:** citar a transcrição automática, documentar o modelo large-v3 e a implementação faster-whisper. Erros de grafia, gíria e atribuição de fala continuam sendo limitações. A extração de áudio descrita no README usou [Parabolic](https://github.com/NickvisionApps/Parabolic) e [yt-dlp](https://github.com/yt-dlp/yt-dlp).
 
+### Nickvision — Parabolic
+NICKVISION. *Parabolic*. [S. l.], [s. d.]. Software. [Repositório oficial](https://github.com/NickvisionApps/Parabolic).
+
+**Como usar no artigo:** identificar a interface gráfica usada para obter as faixas de áudio dos vídeos. O Parabolic usa o yt-dlp para fazer o download.
+
+### Projeto yt-dlp — download dos áudios
+YT-DLP. *yt-dlp*. [S. l.], [s. d.]. Software. [Repositório oficial](https://github.com/yt-dlp/yt-dlp).
+
+**Como usar no artigo:** explicar que o yt-dlp é o programa de código aberto que realiza o download dos arquivos de áudio e vídeo; no fluxo descrito, foi utilizado pelo Parabolic. Essa etapa não faz a transcrição.
+
+### SYSTRAN — faster-whisper
+SYSTRAN. *faster-whisper*. [S. l.], [s. d.]. Software. [Repositório oficial](https://github.com/SYSTRAN/faster-whisper).
+
+**Como usar no artigo:** identificar a implementação que executou o modelo Whisper. O faster-whisper utiliza o CTranslate2 para a execução do modelo; não é o nome do modelo de reconhecimento de fala.
+
+### OpenAI (2023) — Whisper large-v3
+OPENAI. *Whisper large-v3*. [S. l.], 2023. Modelo de reconhecimento automático de fala. [Ficha do modelo](https://huggingface.co/openai/whisper-large-v3) · [Anúncio oficial da versão](https://github.com/openai/whisper/discussions/1762).
+
+**Como usar no artigo:** documentar a versão específica do modelo usada para transcrever as falas em português. Esta é a referência do modelo, complementar ao artigo sobre o Whisper de Radford et al. (2023).
+
 ### Fernandez, Bertholini e Maia (2025) — documentação de dados
 FERNANDEZ, Michelle; BERTHOLINI, Frederico; MAIA, Bárbara. Políticas de saúde dos Estados brasileiros durante a pandemia de Covid-19: um dataset das normativas produzidas. *Dados*, v. 68, n. 3, e20230153, 2025. [DOI](https://doi.org/10.1590/dados.2025.68.3.004).
 
