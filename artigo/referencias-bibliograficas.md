@@ -1,6 +1,36 @@
 # Referências bibliográficas | Pesquisa LoL — Corpus Yiok
 
-Bibliografia de trabalho para o artigo e a apresentação. Ajustar o estilo final às normas da revista escolhida. As notas explicam a função de cada fonte, sem transferir automaticamente seus resultados para o canal Yiok.
+## Bibliografia da versão final
+
+Esta seção reúne as 24 referências da versão final do estudo em ordem alfabética. Abaixo dela ficam as anotações de trabalho, incluindo leituras e fontes de versões anteriores; elas não fazem parte da lista final.
+
+- ALBUQUERQUE, Rodrigo; MATOS, Tauane. Fica empoderada lá na cozinha: metapragmáticas misóginas no League of Legends. Traços de Linguagem, v. 6, n. 1, p. 22–38, 2022. DOI: <https://doi.org/10.30681/2594.9063.2022v6n1id11651>.
+- ARKADE. Ranked LoL: como subir de elo no LoL sem perder a sanidade. Arkade, 14 mar. 2024. Disponível em: <https://arkade.com.br/ranked-lol-como-subir-de-elo-no-lol-sem-perder-a-sanidade/>. Acesso em: 24 nov. 2026.
+- BAREITHER, Christoph. Playful Virtual Violence: An Ethnography of Emotional Practices in Video Games. Cambridge: Cambridge University Press, 2020. DOI: <https://doi.org/10.1017/9781108873079>.
+- BASSIGNANA, Elisa; BASILE, Valerio; PATTI, Viviana. HurtLex: A multilingual lexicon of words to hurt. In: CONFERENCE ON COMPUTATIONAL LINGUISTICS, 5., 2018, Turin. Proceedings […]. Turin: Accademia University Press, 2018. p. 52–57. Disponível em: <https://aclanthology.org/2018.clicit-1.11/>.
+- CATARINA, Giulia. Streamer brasileiro é banido de todos os jogos da Riot; entenda. THESPIKE, 2025. Disponível em: <https://www.thespike.gg/br/valorant/news/valorant-riot-banido-jogos-streamer/7180>. Acesso em: 26 nov. 2026.
+- COTE, Amanda C. “I Can Defend Myself”: Women’s Strategies for Coping With Harassment While Gaming Online. Games and Culture, v. 12, n. 2, p. 136–155, 2017. DOI: <https://doi.org/10.1177/1555412015587603>.
+- COTE, Amanda C. Writing “Gamers”: The Gendered Construction of Gamer Identity in Nintendo Power (1994–1999). Games and Culture, v. 13, n. 5, p. 479–503, 2018. DOI: <https://doi.org/10.1177/1555412015624742>.
+- GRIMMER, Justin; STEWART, Brandon M. Text as Data: The Promise and Pitfalls of Automatic Content Analysis Methods for Political Texts. Political Analysis, v. 21, n. 3, p. 267–297, 2013. DOI: <https://doi.org/10.1093/pan/mps028>.
+- GUIMARÃES, Maisa Campos; PEDROZA, Regina Lucia Sucupira. Violência contra a mulher: problematizando definições teóricas, filosóficas e jurídicas. Psicologia & Sociedade, v. 27, n. 2, p. 256–266, 2015. DOI: <https://doi.org/10.1590/1807-03102015v27n2p256>.
+- KOUNG, Elena; ZHANG, Zinan; GUI, Xinning; KOU, Yubo. Gendered Toxicity in Competitive Gaming: Women’s Perceptions and Responses. Proceedings of the ACM on Human-Computer Interaction, v. 9, n. 6, art. GAMES015, 2025. DOI: <https://doi.org/10.1145/3748610>.
+- MANNE, Kate. Down Girl: The Logic of Misogyny. New York: Oxford University Press, 2017. DOI: <https://doi.org/10.1093/oso/9780190604981.001.0001>.
+- MARTÍNEZ ARRANZ, Alfonso; ZECH, Steven T.; BONOTTI, Matteo. Political Parties and Civility in Parliament: The Case of Australia from 1901 to 2020. Parliamentary Affairs, v. 77, n. 2, p. 371–399, 2024. DOI: <https://doi.org/10.1093/pa/gsad008>.
+- MEDRADO, Andrea Meyer; MENDES, Adler Moreno. O silêncio não é a melhor arma: misoginia e violência contra as mulheres no game League of Legends. Animus. Revista Interamericana de Comunicação Midiática, v. 19, n. 39, p. 143–165, 2020. DOI: <https://doi.org/10.5902/2175497740329>.
+- NICKVISION. Parabolic. [S. l.], [s. d.]. Software. Disponível em: <https://github.com/NickvisionApps/Parabolic>.
+- OPENAI. Whisper large-v3. [S. l.], 2023. Modelo de reconhecimento de fala. Disponível em: <https://huggingface.co/openai/whisper-large-v3>.
+- RADFORD, Alec et al. Robust Speech Recognition via Large-Scale Weak Supervision. arXiv, 2022. Disponível em: <https://arxiv.org/abs/2212.04356>. Acesso em: 25 nov. 2026.
+- RATAN, Rabindra A. et al. Stand by Your Man: An Examination of Gender Disparity in League of Legends. Games and Culture, v. 10, n. 5, p. 438–462, 2015. DOI: <https://doi.org/10.1177/1555412014567228>.
+- RIEDER, Bernhard. YouTube Data Tools. [S. l.], 2015. Software. Disponível em: <https://tools.digitalmethods.net/netvizz/youtube/>.
+- RIOT GAMES. O que é League of Legends? [S. l.], [s. d.]. Disponível em: <https://www.leagueoflegends.com/pt-br/how-to-play/>. Acesso em: 26 nov. 2026.
+- SALTER, Anastasia; BLODGETT, Bridget. Hypermasculinity & Dickwolves: The Contentious Role of Women in the New Gaming Public. Journal of Broadcasting & Electronic Media, v. 56, n. 3, p. 401–416, 2012. DOI: <https://doi.org/10.1080/08838151.2012.705199>.
+- SPEARMAN, Charles. The Proof and Measurement of Association between Two Things. The American Journal of Psychology, v. 15, n. 1, p. 72–101, 1904. DOI: <https://doi.org/10.2307/1412159>.
+- SYSTRAN. faster-whisper. [S. l.], [s. d.]. Software. Disponível em: <https://github.com/SYSTRAN/faster-whisper>.
+- TEIXEIRA, Ian. LoL: Monochampion do Desafiante recebe ban em todas as contas e está proibido de jogar qualquer jogo da Riot. Mais Esports, 2025. Disponível em: <https://maisesports.com.br/lol-monochampion-do-desafiante-recebe-ban-em-todas-as-contas-e-esta-proibido-de-jogar-qualquer-jogo-da-riot>. Acesso em: 26 nov. 2026.
+- YT-DLP. yt-dlp. [S. l.], [s. d.]. Software. Disponível em: <https://github.com/yt-dlp/yt-dlp>.
+
+## Bibliografia de trabalho e notas de leitura
+
 
 ## Gênero, jogos e League of Legends
 

@@ -2,6 +2,13 @@
 
 Estudo de caso sobre linguagem, misoginia e visibilidade em vídeos de League of Legends no YouTube. Projeto independente de **Lídia Belas** (Antropologia/UFBA), vinculado às disciplinas de **Métodos Digitais** e **Laboratório Quantitativo em Ciências Sociais**. A documentação registra as decisões metodológicas e permite reproduzir a análise.
 
+## Documentação da análise
+
+- [Resultados consolidados, tabela por vídeo e figuras](artigo/resultados.md)
+- [Bibliografia da versão final e notas de leitura](artigo/referencias-bibliograficas.md#bibliografia-da-versão-final)
+- [Decisões metodológicas](artigo/decisoes-metodologicas.md)
+- [Notebook da análise atual](scripts/analise-mol-yiok.ipynb)
+
 ## Pergunta de pesquisa
 
 **Nos 43 vídeos de League of Legends do canal Yiok, qual é a relação entre a frequência de termos associados à misoginia nas falas, medida por mil palavras transcritas, e o número de visualizações no YouTube?**
@@ -28,7 +35,8 @@ pesquisa_lol/
 │   ├── mol-com-frases-de-cena.csv          ← comparação de sensibilidade
 │   └── descartados/                       ← versões anteriores, para consulta histórica
 ├── scripts/                               ← scripts de análise
-│   └── analise_lexical.py                    ← análise legada de comentários e segmentos de transcrição
+│   ├── analise-mol-yiok.ipynb              ← notebook da análise atual de transcrições e visualizações
+│   └── analise_lexical.py                  ← análise legada de comentários e segmentos de transcrição
 └── data/                                  ← dados da pesquisa (brutos e analíticos)
     ├── data_base yiok - videos.csv        ← base de vídeos (43 linhas, 30+ variáveis do YTDT + categoria_video)
     ├── data_base yiok.csv                 ← cópia da base de vídeos (upload via navegador)

@@ -6,7 +6,7 @@
 
 - **Só acesse ou consulte este repositório quando Lídia pedir.** Um pedido de análise ou revisão autoriza leitura, não alterações.
 - **Antes de mudar qualquer coisa, informe o que pretende fazer e espere a autorização explícita da Lídia.** Isso vale para criar, editar, mover ou apagar arquivos, gerar ou substituir resultados no repositório, fazer commits, criar branches, abrir pull requests, dar push ou fazer merge, mesmo para correções pequenas.
-- A autorização vale só para a ação, os arquivos e o modo de acesso combinados. Se o escopo mudar, peça autorização de novo. Uma exceção à regra da chave SSH para uma tarefa não vale para a próxima.
+- **Antes de cada commit, peça autorização explícita diretamente à Lídia.** Informe os arquivos, o que será alterado, a branch de destino e o meio de acesso. A autorização vale apenas para aquele commit e o escopo combinado. Se o escopo mudar, ou se for preciso outro commit, peça autorização novamente. Sem autorização, não altere o repositório nem faça commit.
 - As listas de tarefas e de boas práticas neste arquivo descrevem como trabalhar **depois** da autorização; não são permissões permanentes.
 
 ## O que é este repositório
@@ -36,8 +36,8 @@ Consulte o [README](README.md) para estrutura de pastas, coleta, transcrição e
 
 ### O que NÃO fazer
 
-- ❌ **NUNCA usar a conta ou token de terceiros** neste repositório. Use apenas git + deploy key SSH da própria Lídia.
-- ❌ **NÃO usar `gh` CLI** neste repositório — apenas `git` + deploy key SSH
+- ❌ **NUNCA usar a conta ou token de terceiros** neste repositório. Use somente a conta ou o meio de acesso da própria Lídia que ela autorizou para a ação.
+- ❌ **NÃO usar `gh` CLI** neste repositório neste repositório.
 - ❌ **NÃO versionar documentos `.docx` de metodologia** (o arquivo enviado pela pesquisadora fica apenas como referência local, não no repo)
 - ❌ **NÃO subir áudios `.mp3` maiores que 25 MB** (limite adotado neste projeto)
 - ❌ **NÃO modificar ou deletar dados originais** coletados (comentários brutos, transcrições, descrições)
@@ -54,17 +54,14 @@ Consulte o [README](README.md) para estrutura de pastas, coleta, transcrição e
 - **`.docx` de metodologia fora do repo** — o documento enviado fica como referência local, não versionado
 - **Áudios >25 MB fora do repo** — 8 áudios que excedem o limite adotado neste projeto ficam com a pesquisadora
 - **Commits claros** — `feat:`, `fix:`, `refactor:`, `docs:` para manter o histórico legível
-- **Deploy key SSH da Lídia** — nunca conta/token de terceiros
 
-## Credenciais e acesso
+## Acesso autorizado
 
-- **Deploy key SSH:** configurada em `~/.ssh/deploy_key_pesquisa_lol_write` (permissão de escrita)
-- **Remote:** `github-pesquisa-lol-write:lidibelas/pesquisa_lol.git`
-- **NUNCA** use token ou conta GitHub de terceiros aqui
+- Não há exigência de chave SSH. O meio de acesso deve ser aprovado pela Lídia para a ação combinada. Nunca use a conta ou as credenciais de terceiros.
 
 ## Estado da análise
 
-O corpus, os dois léxicos ativos e os resultados da análise de transcrições × visualizações estão disponíveis. As cinco tabelas de resultados legados ficam em `data/analise/resultado/resultado_v1/`. O CSV do recorte atual, os materiais de leitura em `tratamento/` e os [gráficos e legendas](data/analise/resultado/resultado_v2/figuras/) ficam em `data/analise/resultado/resultado_v2/`.
+O corpus, os dois léxicos ativos e os resultados da análise de transcrições × visualizações estão disponíveis. As cinco tabelas de resultados legados ficam em `data/analise/resultado/resultado_v1/`. O CSV do recorte atual, os materiais de leitura em `tratamento/` e os [gráficos e legendas](data/analise/resultado/resultado_v2/figuras/) ficam em `data/analise/resultado/resultado_v2/`. Consulte também os [resultados consolidados](artigo/resultados.md) e a [bibliografia da versão final](artigo/referencias-bibliograficas.md#bibliografia-da-versão-final).
 
 ## Contexto acadêmico
 

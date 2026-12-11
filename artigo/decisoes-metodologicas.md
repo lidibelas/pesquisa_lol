@@ -1,6 +1,6 @@
 # Decisões metodológicas | Pesquisa LoL — Corpus Yiok
 
-Este documento reúne decisões para o artigo de Laboratório Quantitativo e para a apresentação em Métodos Digitais. A fonte do desenho e da coleta é o [README do projeto](../README.md). **Estado:** corpus e léxicos disponíveis; nova análise, tabela final, gráfico e correlações ainda não executados. Não reutilizar números do recorte anterior como resultados deste.
+Este documento reúne decisões para o artigo de Laboratório Quantitativo e para a apresentação em Métodos Digitais. A fonte do desenho e da coleta é o [README do projeto](../README.md). **Estado:** análise de transcrições × visualizações concluída. Consulte os [resultados consolidados, a tabela por vídeo e os gráficos](resultados.md). As tabelas do recorte anterior são mantidas apenas como registro histórico.
 
 ## 1. Pergunta e desenho
 
@@ -49,12 +49,12 @@ No arquivo **com**, seis dessas linhas têm status `principal`; `mulher falando 
 
 As duas versões usam as **mesmas exceções de frase** e as mesmas categorias auxiliares. A seleção foi feita antes de executar a comparação com views. Não trocar de especificação em função de qual resultado ficou mais forte.
 
-## 5. Contagem e CSV a produzir
+## 5. Contagem e estrutura do CSV
 
 - Buscar palavras inteiras e expressões literais, com variantes explicitadas e sem diferenciar maiúsculas de minúsculas. Não interpretar automaticamente contexto, alvo ou intenção. Em sobreposição, contar a expressão elegível mais longa uma vez; entradas fora da contagem não bloqueiam termos elegíveis.
 - **Ocorrência:** cada correspondência elegível, incluindo repetições. **Flag:** um segmento com ao menos uma correspondência no grupo em questão, ainda que contenha mais de uma.
 - **Taxa:** ocorrências principais / total de palavras da transcrição × 1.000. Ausente/vazia → sem taxa; transcrição analisável sem ocorrência → zero. Reportar total bruto junto à taxa, especialmente em textos curtos.
-- **Tabela nova:** uma linha por `videoId`, com views do arquivo, formato, categoria, total de palavras, ocorrências principais, flags e taxa por mil palavras para cada versão, e flags auxiliares por categoria. Se processar descrição, usar colunas distintas. Conferir 43 IDs únicos e cobertura das transcrições antes de interpretar.
+- **Tabela de resultados:** uma linha por `videoId`, com views do arquivo, formato, categoria, total de palavras, ocorrências principais, flags e taxa por mil palavras para cada versão, e flags auxiliares por categoria. Se processar descrição, usar colunas distintas. Conferir 43 IDs únicos e cobertura das transcrições antes de interpretar.
 - Não sobrescrever dados brutos ou tabelas antigas. `scripts/analise_lexical.py` não implementa o protocolo acima. A coluna histórica `freq_mol_por_mil` conta segmentos sinalizados por mil segmentos e não é a nova taxa por palavras.
 
 ## 6. Comparação e o que reportar
