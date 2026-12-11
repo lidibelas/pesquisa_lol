@@ -1,6 +1,6 @@
 # Decisões metodológicas | Pesquisa LoL — Corpus Yiok
 
-Este documento reúne decisões para o artigo de Laboratório Quantitativo e para a apresentação em Métodos Digitais. A fonte do desenho e da coleta é o [README do projeto](../README.md). **Estado:** análise de transcrições × visualizações concluída. Consulte os [resultados consolidados, a tabela por vídeo e os gráficos](resultados.md). As tabelas do recorte anterior são mantidas apenas como registro histórico.
+Este documento reúne decisões para o artigo de Laboratório Quantitativo e para a apresentação em Métodos Digitais. O [README](../README.md) funciona como índice dos resultados, do código e dos dados. **Estado:** análise de transcrições × visualizações concluída. Consulte os [resultados consolidados, a tabela por vídeo e os gráficos](resultados.md). As tabelas do recorte anterior são mantidas apenas como registro histórico.
 
 ## 1. Pergunta e desenho
 
@@ -15,11 +15,31 @@ Este documento reúne decisões para o artigo de Laboratório Quantitativo e par
 
 | Fonte | Decisão |
 |---|---|
-| [Metadados](../data/data_base%20yiok%20-%20videos.csv) | O README registra YouTube Data Tools v2, módulos Channel Info e Video List. Usar `viewCount` como valor do arquivo da coleta, não como contador atual. A data exata dessa medição deve ser indicada se houver registro verificável; não confundir com a janela de publicação. |
-| Áudio | O README registra a extração com Parabolic/yt-dlp. Usar as transcrições já existentes, sem baixar ou transcrever de novo nesta etapa. |
-| Transcrição | O README registra faster-whisper, Whisper large-v3, idioma `pt`, CUDA/float16, beam 5, VAD ligado e condicionamento no texto anterior desligado. Usar apenas a coluna `texto` do CSV segmentado, sem timestamps no total de palavras. Não presumir que toda fala seja do criador. |
+| [Metadados](../data/data_base%20yiok%20-%20videos.csv) | Coleta com YouTube Data Tools v2, módulos Channel Info e Video List. Usar `viewCount` como valor do arquivo da coleta, não como contador atual. A data exata dessa medição deve ser indicada se houver registro verificável; não confundir com a janela de publicação. |
+| Áudio | Extração com [Parabolic](https://github.com/NickvisionApps/Parabolic) e yt-dlp. Usar as transcrições já existentes, sem baixar ou transcrever de novo nesta etapa. |
+| Transcrição | Transcrição com [faster-whisper](https://github.com/SYSTRAN/faster-whisper), Whisper large-v3, idioma `pt`, CUDA/float16, beam 5, VAD ligado e condicionamento no texto anterior desligado. Usar apenas a coluna `texto` do CSV segmentado, sem timestamps no total de palavras. Não presumir que toda fala seja do criador. |
 | Descrição escrita | A base traz 14 vazias e 29 preenchidas, em sua maioria texto padrão. Se houver contagem, registrar em colunas próprias e fora do denominador das falas. Descrição vazia não é texto analisado com zero achados. |
-| Formato e conteúdo | Manter Short/longo e as cinco categorias descritivas do README: gameplay, entretenimento/meme, guia/tutorial, treta/drama e relacionamento/e-girl. Formato e categoria de conteúdo não são a mesma variável. |
+| Formato e conteúdo | Manter Short/longo e as cinco categorias descritivas registradas nos metadados: gameplay, entretenimento/meme, guia/tutorial, treta/drama e relacionamento/e-girl. Formato e categoria de conteúdo não são a mesma variável. |
+
+### Registro técnico da coleta e da transcrição
+
+O **Channel Info** identificou o canal e o **Video List** exportou os metadados dos vídeos. Na preparação do áudio, as versões registradas no primeiro teste bem-sucedido foram **yt-dlp 2026.08.19**, **Deno 2.9.7** e **FFmpeg n8.1.1-8-gb21e00eda5-20260524**. O nome do MP3 inclui o título e o identificador do vídeo; o vínculo com as transcrições é feito pelo diretório de cada `videoId`, não pelo nome completo do MP3.
+
+O estudo usou transcrição própria em português. O TXT serve para leitura, o CSV preserva os segmentos com tempos e a coluna `texto`, e o arquivo de metadados registra parâmetros e estatísticas da transcrição. Só a coluna `texto` entra na taxa principal. A lista por categoria foi preservada no [README anterior](https://github.com/lidibelas/pesquisa_lol/blob/82caa9f5f8d629de00f8c7c9a0d7fc1f23a22173/README.md).
+
+### Como as categorias de conteúdo foram definidas
+
+A classificação foi **indutiva**: as categorias foram elaboradas a partir dos títulos, descrições e transcrições, em vez de aplicar uma lista pronta. Para decidir a categoria, observaram-se o objetivo predominante do vídeo, o formato e a estrutura narrativa, a presença de conflito interpessoal e o papel de gênero ou relacionamento no enredo. Se a partida continua sendo o foco, a presença de uma provocação não muda a categoria para `treta_drama`. As categorias descrevem o conteúdo e não entram no cálculo da taxa principal.
+
+| Categoria | Vídeos | Critério |
+| --- | ---: | --- |
+| `gameplay` | 14 | Partidas, momentos de jogo e clipes em que jogar é o foco. |
+| `entretenimento_meme` | 20 | Clipes humorísticos, memes e piadas. |
+| `guia_tutorial` | 5 | Vídeos em que ensinar é o objetivo: guias, análise de itens e runas, dicas ou coaching. |
+| `treta_drama` | 3 | O conflito entre jogadores ou criadores é o centro da narrativa, não apenas parte da partida. |
+| `relacionamento_egirl` | 1 | Gênero e relacionamento aparecem no próprio enredo, não apenas como menção lateral. |
+
+Para localizar um vídeo ou conferir a classificação, filtre a coluna `categoria_video` na [base oficial de metadados](../data/data_base%20yiok%20-%20videos.csv). Use a coluna `tipo` para distinguir Shorts e longos; ela não equivale à categoria de conteúdo.
 
 ## 3. Construção do MOL e decisões de inclusão
 
